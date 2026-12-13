@@ -8,6 +8,7 @@ No prior experience needed.
 [![GitHub stars](https://img.shields.io/github/stars/Acourages/start-learning-ai?style=social)](https://github.com/Acourages/start-learning-ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-blue.svg)](CONTRIBUTING.md)
 
 ---
 
@@ -21,7 +22,7 @@ No prior experience needed.
 
 ### Quick Start
 
-1. Star this repository
+1. **Star** this repository (helps others find it)
 2. Read the [Roadmap](docs/roadmap.md)
 3. Start here → [Python for AI](docs/01-foundations/python-for-ai.md)
 
@@ -51,13 +52,13 @@ No prior experience needed.
 ### Phase 4 — Generative AI
 - [Prompt Engineering](docs/04-generative-ai/prompt-engineering.md)
 - [RAG Systems](docs/04-generative-ai/rag.md)
-- [AI Agents](docs/04-generative-ai/agents.md)
-- [Modern Tools](docs/04-generative-ai/tools.md)
+- [AI Agents](docs/04-generative-ai/agents.md) *(coming soon)*
+- [Modern Tools](docs/04-generative-ai/tools.md) *(coming soon)*
 
 ### Phase 5 — Projects
-- [Beginner Projects](docs/05-projects/beginner.md)
-- [Intermediate Projects](docs/05-projects/intermediate.md)
-- [Portfolio Guide](docs/05-projects/portfolio.md)
+- [Beginner Projects](docs/05-projects/beginner.md) *(coming soon)*
+- [Intermediate Projects](docs/05-projects/intermediate.md) *(coming soon)*
+- [Portfolio Guide](docs/05-projects/portfolio.md) *(coming soon)*
 
 ---
 
@@ -77,10 +78,25 @@ Full list → [docs/resources.md](docs/resources.md)
 
 ## Contributing
 
-Found a better resource or want to improve a lesson?  
-Pull requests and issues are very welcome.
+We welcome contributors of all levels — especially beginners!
 
-See [CONTRIBUTING.md](CONTRIBUTING.md)
+You can help by:
+- Improving existing lessons
+- Adding missing content
+- Fixing typos or unclear explanations
+- Suggesting better free resources
+
+Read the [Contributing Guide](CONTRIBUTING.md) to get started.
+
+---
+
+## Contributors
+
+Thanks to everyone who helps improve this project!
+
+<a href="https://github.com/Acourages/start-learning-ai/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Acourages/start-learning-ai" />
+</a>
 
 ---
 
@@ -93,4 +109,4 @@ MIT License
 **Start today.**  
 The best time to start learning AI was yesterday. The second best time is now.
 
-⭐ Star the repo if this helps you.
+⭐ Star the repo if this helps you — it really makes a difference.
