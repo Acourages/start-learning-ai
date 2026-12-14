@@ -1,34 +1,41 @@
-# Start Learning AI 🤖
+<p align="center">
+  <h1 align="center">Start Learning AI 🤖</h1>
+  <p align="center">
+    <b>The free, structured roadmap to go from zero to building real AI systems</b><br>
+    No paid courses. No confusion. Just a clear path.
+  </p>
+</p>
 
-**A complete free roadmap to learn Artificial Intelligence from zero.**
-
-Clear path • Practical projects • Real skills  
-No prior experience needed.
-
-[![GitHub stars](https://img.shields.io/github/stars/Acourages/start-learning-ai?style=social)](https://github.com/Acourages/start-learning-ai)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-blue.svg)](CONTRIBUTING.md)
-
----
-
-### Who is this for?
-
-- Complete beginners who want to **start learning AI**
-- Developers who want a clear path into Machine Learning & Generative AI
-- Anyone tired of scattered tutorials and outdated courses
+<p align="center">
+  <img src="https://img.shields.io/github/stars/Acourages/start-learning-ai?style=social" alt="Stars">
+  <img src="https://img.shields.io/github/forks/Acourages/start-learning-ai?style=social" alt="Forks">
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome">
+</p>
 
 ---
 
-### Quick Start
+### 🚀 Why this repo exists
 
-1. **Star** this repository (helps others find it)
-2. Read the [Roadmap](docs/roadmap.md)
-3. Start here → [Python for AI](docs/01-foundations/python-for-ai.md)
+Most people who want to learn AI get lost in:
+- Random YouTube videos
+- Outdated courses
+- Overly academic explanations
+- No clear order
+
+This repository gives you **one clear path** from absolute beginner to building real projects.
 
 ---
 
-## Learning Path
+### ⚡ Quick Start
+
+1. **Star** this repo (it helps a lot)
+2. Open the [Roadmap](docs/roadmap.md)
+3. Start with → [Python for AI](docs/01-foundations/python-for-ai.md)
+
+---
+
+## 📖 Complete Learning Path
 
 ### Phase 0 — Getting Started
 - [How to learn AI effectively](docs/00-getting-started/how-to-learn.md)
@@ -62,9 +69,9 @@ No prior experience needed.
 
 ---
 
-## Best Free Resources
+## 🎯 Best Free Resources (Curated)
 
-| Topic              | Resource                                                                 | Level        |
+| Topic              | Best Resource                                                            | Level        |
 |--------------------|--------------------------------------------------------------------------|--------------|
 | Generative AI      | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Beginner     |
 | LLMs from Scratch  | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)     | Intermediate |
@@ -76,23 +83,30 @@ Full list → [docs/resources.md](docs/resources.md)
 
 ---
 
-## Contributing
+## 👤 Who is this for?
 
-We welcome contributors of all levels — especially beginners!
-
-You can help by:
-- Improving existing lessons
-- Adding missing content
-- Fixing typos or unclear explanations
-- Suggesting better free resources
-
-Read the [Contributing Guide](CONTRIBUTING.md) to get started.
+- Absolute beginners
+- Developers switching into AI
+- Students who want a clear self-taught path
+- Anyone tired of jumping between random tutorials
 
 ---
 
-## Contributors
+## 🛠️ Contributing
 
-Thanks to everyone who helps improve this project!
+This project grows with the community.
+
+You can help by:
+- Improving lessons
+- Adding missing content
+- Fixing unclear explanations
+- Suggesting better free resources
+
+Read the [Contributing Guide](CONTRIBUTING.md)
+
+---
+
+## ⭐ Contributors
 
 <a href="https://github.com/Acourages/start-learning-ai/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=Acourages/start-learning-ai" />
@@ -100,13 +114,10 @@ Thanks to everyone who helps improve this project!
 
 ---
 
-## License
+<p align="center">
+  <b>The best time to start learning AI was yesterday.<br>The second best time is now.</b>
+</p>
 
-MIT License
-
----
-
-**Start today.**  
-The best time to start learning AI was yesterday. The second best time is now.
-
-⭐ Star the repo if this helps you — it really makes a difference.
+<p align="center">
+  ⭐ Star this repo if it helps you — it really makes a difference.
+</p>
