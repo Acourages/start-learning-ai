@@ -52,11 +52,11 @@ No prior experience needed.
 ### Phase 4 — Generative AI
 - [Prompt Engineering](docs/04-generative-ai/prompt-engineering.md)
 - [RAG Systems](docs/04-generative-ai/rag.md)
-- [AI Agents](docs/04-generative-ai/agents.md) *(coming soon)*
+- [AI Agents](docs/04-generative-ai/agents.md)
 - [Modern Tools](docs/04-generative-ai/tools.md) *(coming soon)*
 
 ### Phase 5 — Projects
-- [Beginner Projects](docs/05-projects/beginner.md) *(coming soon)*
+- [Beginner Projects](docs/05-projects/beginner.md)
 - [Intermediate Projects](docs/05-projects/intermediate.md) *(coming soon)*
 - [Portfolio Guide](docs/05-projects/portfolio.md) *(coming soon)*
 
