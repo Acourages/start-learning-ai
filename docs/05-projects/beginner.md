@@ -107,4 +107,4 @@ while True:
 
 When you feel comfortable with these, move to:
 
-**→ [Intermediate Projects](intermediate.md)**
+**→ Intermediate Projects** *(planned)*

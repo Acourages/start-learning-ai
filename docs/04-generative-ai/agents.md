@@ -153,5 +153,5 @@ Multiple specialized agents that collaborate (researcher, coder, critic, etc.).
 
 ## Next Step
 
-**→ [Modern Tools](tools.md)**  
+**→ Modern Tools** *(planned)*
 or go to **[Beginner Projects](../05-projects/beginner.md)**

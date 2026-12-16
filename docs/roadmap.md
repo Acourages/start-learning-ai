@@ -69,7 +69,7 @@ This is where most people want to be in 2026.
 1. [Prompt Engineering](04-generative-ai/prompt-engineering.md)  
 2. [RAG (Retrieval-Augmented Generation)](04-generative-ai/rag.md)  
 3. [Agents](04-generative-ai/agents.md)  
-4. [Modern Tools](04-generative-ai/tools.md)
+4. Modern Tools *(planned)*
 
 **Top resources:**
 - [Microsoft Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners)
@@ -85,8 +85,8 @@ This is where most people want to be in 2026.
 Learning without building is incomplete.
 
 - [Beginner Projects](05-projects/beginner.md)
-- [Intermediate Projects](05-projects/intermediate.md)
-- [Portfolio Guide](05-projects/portfolio.md)
+- Intermediate Projects *(planned)*
+- Portfolio Guide *(planned)*
 
 ---
 
