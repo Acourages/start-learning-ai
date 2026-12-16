@@ -48,7 +48,7 @@ This repository gives you **one clear path** from absolute beginner to building 
 
 ### Phase 2 — Classical Machine Learning
 - [Supervised Learning](docs/02-machine-learning/supervised.md)
-- [Unsupervised Learning](docs/02-machine-learning/evaluation.md)
+- [Unsupervised Learning](docs/02-machine-learning/unsupervised.md)
 - [Model Evaluation](docs/02-machine-learning/evaluation.md)
 
 ### Phase 3 — Deep Learning
