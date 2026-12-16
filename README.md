@@ -48,7 +48,7 @@ This repository gives you **one clear path** from absolute beginner to building 
 
 ### Phase 2 — Classical Machine Learning
 - [Supervised Learning](docs/02-machine-learning/supervised.md)
-- [Unsupervised Learning](docs/02-machine-learning/unsupervised.md)
+- [Unsupervised Learning](docs/02-machine-learning/evaluation.md)
 - [Model Evaluation](docs/02-machine-learning/evaluation.md)
 
 ### Phase 3 — Deep Learning
@@ -65,7 +65,7 @@ This repository gives you **one clear path** from absolute beginner to building 
 ### Phase 5 — Projects
 - [Beginner Projects](docs/05-projects/beginner.md)
 - [Intermediate Projects](docs/05-projects/intermediate.md) *(coming soon)*
-- [Portfolio Guide](docs/05-projects/portfolio.md) *(coming soon)*
+- [Portfolio Guide](docs/05-projects/portfolio.md)
 
 ---
 
