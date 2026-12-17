@@ -1,8 +1,7 @@
 <p align="center">
   <h1 align="center">Start Learning AI 🤖</h1>
   <p align="center">
-    <b>The free, structured roadmap to go from zero to building real AI systems</b><br>
-    No paid courses. No confusion. Just a clear path.
+    <b>A free, clear path from absolute zero to building real AI systems</b>
   </p>
 </p>
 
@@ -15,109 +14,101 @@
 
 ---
 
-### 🚀 Why this repo exists
+### 👋 Welcome
 
-Most people who want to learn AI get lost in:
-- Random YouTube videos
-- Outdated courses
-- Overly academic explanations
-- No clear order
+Want to learn AI but don’t know where to start?
 
-This repository gives you **one clear path** from absolute beginner to building real projects.
+You’re not alone. Most people get stuck jumping between random tutorials, outdated courses, and confusing explanations.
 
----
-
-### ⚡ Quick Start
-
-1. **Star** this repo (it helps a lot)
-2. Open the [Roadmap](docs/roadmap.md)
-3. Start with → [Python for AI](docs/01-foundations/python-for-ai.md)
+This repository gives you **one clear path**.  
+No paid courses. No fluff. Just a structured roadmap you can follow step by step.
 
 ---
 
-## 📖 Complete Learning Path
+### 🚀 Quick Start
 
-### Phase 0 — Getting Started
-- [How to learn AI effectively](docs/00-getting-started/how-to-learn.md)
-- [Environment Setup](docs/00-getting-started/setup.md)
+1. **Star** this repo (it really helps)
+2. Open the **[Roadmap](docs/roadmap.md)**
+3. Start here → **[Python for AI](docs/01-foundations/python-for-ai.md)**
 
-### Phase 1 — Foundations
-- [Python for AI](docs/01-foundations/python-for-ai.md)
-- [Math Essentials](docs/01-foundations/math-essentials.md)
-- [Data Handling (NumPy & Pandas)](docs/01-foundations/data-handling.md)
-
-### Phase 2 — Classical Machine Learning
-- [Supervised Learning](docs/02-machine-learning/supervised.md)
-- [Unsupervised Learning](docs/02-machine-learning/unsupervised.md)
-- [Model Evaluation](docs/02-machine-learning/evaluation.md)
-
-### Phase 3 — Deep Learning
-- [Neural Networks (PyTorch)](docs/03-deep-learning/neural-networks.md)
-- [Computer Vision (CNNs)](docs/03-deep-learning/computer-vision.md)
-- [NLP & Transformers](docs/03-deep-learning/nlp.md)
-
-### Phase 4 — Generative AI
-- [Prompt Engineering](docs/04-generative-ai/prompt-engineering.md)
-- [RAG Systems](docs/04-generative-ai/rag.md)
-- [AI Agents](docs/04-generative-ai/agents.md)
-- [Modern Tools](docs/04-generative-ai/tools.md)
-
-### Phase 5 — Projects
-- [Beginner Projects](docs/05-projects/beginner.md)
-- [Intermediate Projects](docs/05-projects/intermediate.md)
-- [Portfolio Guide](docs/05-projects/portfolio.md)
+That’s it. Just begin.
 
 ---
 
-## 🎯 Best Free Resources (Curated)
+### 📖 Learning Path
 
-| Topic              | Best Resource                                                            | Level        |
-|--------------------|--------------------------------------------------------------------------|--------------|
-| Generative AI      | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Beginner     |
-| LLMs from Scratch  | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)     | Intermediate |
-| Classical ML       | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | Beginner     |
-| Prompt Engineering | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | All levels   |
-| AI Agents          | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Beginner     |
+| Phase | What you’ll learn |
+|-------|-------------------|
+| **0. Getting Started** | Mindset + environment setup |
+| **1. Foundations** | Python, Math essentials, Data handling |
+| **2. Machine Learning** | Supervised, Unsupervised, Evaluation |
+| **3. Deep Learning** | Neural Networks, Computer Vision, NLP |
+| **4. Generative AI** | Prompt Engineering, RAG, Agents, Tools |
+| **5. Projects** | Beginner → Intermediate projects + Portfolio guide |
 
-Full list → [docs/resources.md](docs/resources.md)
+#### Full breakdown
 
----
+**Phase 0 — Getting Started**  
+[How to learn AI effectively](docs/00-getting-started/how-to-learn.md) · [Environment Setup](docs/00-getting-started/setup.md)
 
-## 👤 Who is this for?
+**Phase 1 — Foundations**  
+[Python for AI](docs/01-foundations/python-for-ai.md) · [Math Essentials](docs/01-foundations/math-essentials.md) · [Data Handling](docs/01-foundations/data-handling.md)
 
-- Absolute beginners
-- Developers switching into AI
-- Students who want a clear self-taught path
-- Anyone tired of jumping between random tutorials
+**Phase 2 — Classical Machine Learning**  
+[Supervised Learning](docs/02-machine-learning/supervised.md) · [Unsupervised Learning](docs/02-machine-learning/unsupervised.md) · [Model Evaluation](docs/02-machine-learning/evaluation.md)
 
----
+**Phase 3 — Deep Learning**  
+[Neural Networks](docs/03-deep-learning/neural-networks.md) · [Computer Vision](docs/03-deep-learning/computer-vision.md) · [NLP & Transformers](docs/03-deep-learning/nlp.md)
 
-## 🛠️ Contributing
+**Phase 4 — Generative AI**  
+[Prompt Engineering](docs/04-generative-ai/prompt-engineering.md) · [RAG Systems](docs/04-generative-ai/rag.md) · [AI Agents](docs/04-generative-ai/agents.md) · [Modern Tools](docs/04-generative-ai/tools.md)
 
-This project grows with the community.
-
-You can help by:
-- Improving lessons
-- Adding missing content
-- Fixing unclear explanations
-- Suggesting better free resources
-
-Read the [Contributing Guide](CONTRIBUTING.md)
+**Phase 5 — Projects**  
+[Beginner Projects](docs/05-projects/beginner.md) · [Intermediate Projects](docs/05-projects/intermediate.md) · [Portfolio Guide](docs/05-projects/portfolio.md)
 
 ---
 
-## ⭐ Contributors
+### 🎯 Best Free Resources
 
-<a href="https://github.com/Acourages/start-learning-ai/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Acourages/start-learning-ai" />
-</a>
+| Topic | Resource | Level |
+|-------|----------|-------|
+| Generative AI | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Beginner |
+| LLMs from Scratch | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Intermediate |
+| Classical ML | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | Beginner |
+| Prompt Engineering | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | All levels |
+| AI Agents | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Beginner |
+
+More resources → [docs/resources.md](docs/resources.md)
+
+---
+
+### 👤 Who is this for?
+
+- Absolute beginners who feel lost
+- Developers who want to move into AI
+- Students looking for a clear self-taught path
+- Anyone tired of random tutorials
+
+---
+
+### 🛠️ Want to help?
+
+This project grows with the community. You can:
+
+- Improve existing lessons
+- Fix unclear explanations
+- Suggest better free resources
+- Add missing content
+
+See the [Contributing Guide](CONTRIBUTING.md)
 
 ---
 
 <p align="center">
-  <b>The best time to start learning AI was yesterday.<br>The second best time is now.</b>
+  <b>The best time to start was yesterday.<br>
+  The second best time is now.</b>
 </p>
 
 <p align="center">
-  ⭐ Star this repo if it helps you — it really makes a difference.
+  ⭐ Star the repo if it helps you — it makes a real difference.
 </p>
