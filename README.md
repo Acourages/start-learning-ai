@@ -64,7 +64,7 @@ This repository gives you **one clear path** from absolute beginner to building 
 
 ### Phase 5 — Projects
 - [Beginner Projects](docs/05-projects/beginner.md)
-- [Intermediate Projects](docs/05-projects/intermediate.md) *(coming soon)*
+- [Intermediate Projects](docs/05-projects/intermediate.md)
 - [Portfolio Guide](docs/05-projects/portfolio.md)
 
 ---
