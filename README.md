@@ -29,7 +29,8 @@ No paid courses. No fluff. Just a structured roadmap you can follow step by step
 
 1. **Star** this repo (it really helps)
 2. Open the **[Roadmap](docs/roadmap.md)**
-3. Start here → **[Python for AI](docs/01-foundations/python-for-ai.md)**
+3. Brand new? Start with the **[First Week Plan](docs/00-getting-started/first-week.md)**
+4. Track yourself with the **[Progress Tracker](docs/progress.md)**
 
 That’s it. Just begin.
 
@@ -39,7 +40,7 @@ That’s it. Just begin.
 
 | Phase | What you’ll learn |
 |-------|-------------------|
-| **0. Getting Started** | Mindset + environment setup |
+| **0. Getting Started** | Mindset + environment setup + first week plan |
 | **1. Foundations** | Python, Math essentials, Data handling |
 | **2. Machine Learning** | Supervised, Unsupervised, Evaluation |
 | **3. Deep Learning** | Neural Networks, Computer Vision, NLP |
@@ -49,7 +50,7 @@ That’s it. Just begin.
 #### Full breakdown
 
 **Phase 0 — Getting Started**  
-[How to learn AI effectively](docs/00-getting-started/how-to-learn.md) · [Environment Setup](docs/00-getting-started/setup.md)
+[How to learn AI effectively](docs/00-getting-started/how-to-learn.md) · [Environment Setup](docs/00-getting-started/setup.md) · [First Week Plan](docs/00-getting-started/first-week.md)
 
 **Phase 1 — Foundations**  
 [Python for AI](docs/01-foundations/python-for-ai.md) · [Math Essentials](docs/01-foundations/math-essentials.md) · [Data Handling](docs/01-foundations/data-handling.md)
@@ -65,6 +66,8 @@ That’s it. Just begin.
 
 **Phase 5 — Projects**  
 [Beginner Projects](docs/05-projects/beginner.md) · [Intermediate Projects](docs/05-projects/intermediate.md) · [Portfolio Guide](docs/05-projects/portfolio.md)
+
+**Track your progress →** [Progress Tracker](docs/progress.md)
 
 ---
 

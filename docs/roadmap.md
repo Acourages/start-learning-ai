@@ -6,7 +6,7 @@ This is the official step-by-step path to **start learning AI** from absolute ze
 
 | Phase | Duration | Goal |
 |-------|----------|------|
-| 0. Getting Started | 1 day | Mindset + tools ready |
+| 0. Getting Started | 1 day – 1 week | Mindset + tools ready |
 | 1. Foundations | 2–4 weeks | Python + Math + Data |
 | 2. Machine Learning | 3–5 weeks | Classical ML solid |
 | 3. Deep Learning | 4–6 weeks | Neural nets + CV + NLP |
@@ -21,6 +21,8 @@ This is the official step-by-step path to **start learning AI** from absolute ze
 
 - [How to learn AI effectively](00-getting-started/how-to-learn.md)
 - [Environment setup (VS Code / Cursor + Python + Git)](00-getting-started/setup.md)
+- [**Your First Week Plan**](00-getting-started/first-week.md) ← start here if you’re brand new
+- [Progress Tracker](progress.md)
 
 ---
 
@@ -90,6 +92,12 @@ Learning without building is incomplete.
 
 ---
 
+## Track Your Progress
+
+Use the **[Progress Tracker](progress.md)** to check off what you’ve completed.
+
+---
+
 ## Tips for Success
 
 1. **Consistency > intensity** — 1 hour every day beats 8 hours once a week.
@@ -99,4 +107,6 @@ Learning without building is incomplete.
 
 ---
 
-Ready? Go to [Phase 0](00-getting-started/how-to-learn.md) and begin.
+Ready?  
+→ Start with the [First Week Plan](00-getting-started/first-week.md)  
+→ Or jump to [How to learn AI effectively](00-getting-started/how-to-learn.md)
