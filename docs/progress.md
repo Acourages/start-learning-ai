@@ -149,6 +149,21 @@ Mark items as done only when you have actually practiced them (not just read abo
 
 ---
 
+## Phase 6 — MLOps & Deployment
+
+- [ ] Understand the difference between training a model and serving it
+- [ ] Packaged a model with joblib or ONNX
+- [ ] Built a simple prediction API with FastAPI
+- [ ] Created a quick demo UI with Gradio or Streamlit
+- [ ] Dockerized at least one ML service
+- [ ] Deployed a model somewhere live (Hugging Face Spaces, Railway, Render, etc.)
+- [ ] Added basic logging or simple monitoring
+- [ ] Understand the idea of model versioning and rollback
+
+**Phase 6 complete when:** At least one of your models is reachable via an API or public demo.
+
+---
+
 ## Overall Milestones
 
 | Milestone | Status |
@@ -161,6 +176,7 @@ Mark items as done only when you have actually practiced them (not just read abo
 | Built at least one agent | [ ] |
 | Have 3+ well-documented projects on GitHub | [ ] |
 | Portfolio is shareable | [ ] |
+| Deployed at least one model live | [ ] |
 
 ---
 
