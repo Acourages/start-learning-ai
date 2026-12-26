@@ -46,6 +46,7 @@ That’s it. Just begin.
 | **3. Deep Learning** | Neural Networks, Computer Vision, NLP |
 | **4. Generative AI** | Prompt Engineering, RAG, Agents, Tools |
 | **5. Projects** | Beginner → Intermediate projects + Portfolio guide |
+| **6. MLOps & Deployment** | Package, serve, and deploy models |
 
 #### Full breakdown
 
@@ -67,6 +68,9 @@ That’s it. Just begin.
 **Phase 5 — Projects**  
 [Beginner Projects](docs/05-projects/beginner.md) · [Intermediate Projects](docs/05-projects/intermediate.md) · [Portfolio Guide](docs/05-projects/portfolio.md)
 
+**Phase 6 — MLOps & Deployment**  
+[MLOps & Deployment](docs/06-mlops/mlops-and-deployment.md)
+
 **Track your progress →** [Progress Tracker](docs/progress.md)
 
 ---
@@ -80,6 +84,7 @@ That’s it. Just begin.
 | Classical ML | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | Beginner |
 | Prompt Engineering | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | All levels |
 | AI Agents | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Beginner |
+| MLOps | [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) | Intermediate |
 
 More resources → [docs/resources.md](docs/resources.md)
 
