@@ -30,6 +30,14 @@ This is a living list of the best free materials. We prioritize quality and stru
 - [ageron/handson-ml3](https://github.com/ageron/handson-ml3) — Excellent notebooks
 - [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners)
 
+## MLOps & Deployment
+
+- [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) — Free practical MLOps course
+- [Made With ML](https://madewithml.com/) — Excellent end-to-end MLOps course
+- [Full Stack Deep Learning](https://fullstackdeeplearning.com/)
+- [Hugging Face Spaces & Deployment Docs](https://huggingface.co/docs/hub/spaces)
+- [FastAPI Official Tutorial](https://fastapi.tiangolo.com/tutorial/)
+
 ## Project Collections
 
 - [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code)
