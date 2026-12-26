@@ -75,6 +75,22 @@ That’s it. Just begin.
 
 ---
 
+### 🛠️ Project Starter Templates
+
+Ready-to-run code for every beginner project:
+
+| Project | Template |
+|---------|----------|
+| Sentiment Analysis | [01-sentiment-analysis](templates/01-sentiment-analysis/) |
+| Image Classifier | [02-image-classifier](templates/02-image-classifier/) |
+| Personal RAG Chatbot | [03-personal-rag-chatbot](templates/03-personal-rag-chatbot/) |
+| Research Agent | [04-research-agent](templates/04-research-agent/) |
+| Resume Matcher | [05-resume-matcher](templates/05-resume-matcher/) |
+
+→ [Browse all templates](templates/)
+
+---
+
 ### 🎯 Best Free Resources
 
 | Topic | Resource | Level |
