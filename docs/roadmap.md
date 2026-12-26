@@ -12,6 +12,7 @@ This is the official step-by-step path to **start learning AI** from absolute ze
 | 3. Deep Learning | 4–6 weeks | Neural nets + CV + NLP |
 | 4. Generative AI | 4+ weeks | LLMs, RAG, Agents |
 | 5. Projects | Ongoing | Portfolio-ready work |
+| 6. MLOps & Deployment | 2–4 weeks | Ship models to production |
 
 ---
 
@@ -89,6 +90,24 @@ Learning without building is incomplete.
 - [Beginner Projects](05-projects/beginner.md)
 - [Intermediate Projects](05-projects/intermediate.md)
 - [Portfolio Guide](05-projects/portfolio.md)
+
+---
+
+## Phase 6 — MLOps & Deployment
+
+**Goal:** Turn models into real services that other people can use.
+
+1. [MLOps & Deployment](06-mlops/mlops-and-deployment.md)
+
+**What you’ll learn:**
+- Packaging models
+- Serving with FastAPI
+- Quick demos with Gradio
+- Docker basics
+- Deploying to Hugging Face Spaces, Railway, Render, etc.
+- Basic monitoring & CI/CD ideas
+
+**Milestone:** Deploy at least one of your models as a live API or demo.
 
 ---
 
