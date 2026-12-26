@@ -1,0 +1,6 @@
+sentence-transformers
+langchain-openai
+gradio>=4.0.0
+numpy
+# Optional for PDF support:
+# pypdf
