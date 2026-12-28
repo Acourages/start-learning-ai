@@ -4,15 +4,15 @@ This is a living list of the best free materials. We prioritize quality and stru
 
 ## Best Structured Courses (GitHub)
 
-| Repository | Stars | Level | Focus |
-|------------|-------|-------|-------|
-| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 125k+ | Beginner | Generative AI applications |
-| [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 70k+ | Beginner | Classical AI + ML |
-| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 75k+ | Beginner | Scikit-learn focused |
-| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 80k+ | Beginner | Building agents |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110k+ | Intermediate | Build GPT from zero |
-| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | 85k+ | Intermediate | Full LLM roadmap |
-| [huggingface/agents-course](https://github.com/huggingface/agents-course) | 35k+ | Beginner+ | Agents with HF |
+| Repository | Level | Focus |
+|------------|-------|-------|
+| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Beginner | Generative AI applications |
+| [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | Beginner | Classical AI + ML |
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | Beginner | Scikit-learn focused |
+| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Beginner | Building agents |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Intermediate | Build GPT from zero |
+| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | Intermediate | Full LLM roadmap |
+| [huggingface/agents-course](https://github.com/huggingface/agents-course) | Beginner+ | Agents with HF |
 
 ## Prompt Engineering
 
@@ -38,6 +38,13 @@ This is a living list of the best free materials. We prioritize quality and stru
 - [Hugging Face Spaces & Deployment Docs](https://huggingface.co/docs/hub/spaces)
 - [FastAPI Official Tutorial](https://fastapi.tiangolo.com/tutorial/)
 
+## Agent Frameworks (Late 2026)
+
+- LangGraph (recommended for controllable agents)
+- CrewAI (multi-agent teams)
+- Microsoft Agent Framework (successor to AutoGen)
+- LlamaIndex (document-heavy agents)
+
 ## Project Collections
 
 - [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code)
@@ -51,6 +58,7 @@ This is a living list of the best free materials. We prioritize quality and stru
 - [openai/openai-cookbook](https://github.com/openai/openai-cookbook)
 - Hugging Face documentation and courses
 - PyTorch tutorials
+- LangGraph & LangChain docs
 
 ---
 

@@ -11,7 +11,7 @@ Before Transformers we used RNNs and LSTMs. They were slow and struggled with lo
 
 Transformers introduced **Self-Attention**, which allows the model to look at all words at the same time and decide which ones are important.
 
-This made models like BERT, GPT, T5, and LLaMA possible.
+This made models like BERT, GPT, T5, LLaMA, and all modern LLMs possible.
 
 ---
 
@@ -68,7 +68,7 @@ output = generator(
 print(output[0]["generated_text"])
 ```
 
-You can replace `"gpt2"` with better models later (like `"distilgpt2"` or instruction-tuned models).
+You can replace `"gpt2"` with better open models later (instruction-tuned Llama-class, Qwen, etc. via Hugging Face or Ollama).
 
 ---
 
@@ -126,13 +126,15 @@ trainer.train()
 
 ---
 
-## 8. Important Models You Should Know
+## 8. Important Models You Should Know (2026)
 
-| Model Type       | Examples                  | Best For                      |
-|------------------|---------------------------|-------------------------------|
-| Encoder only     | BERT, RoBERTa, DistilBERT | Classification, NER           |
-| Decoder only     | GPT-2, GPT-3.5, LLaMA     | Text Generation               |
-| Encoder-Decoder  | T5, BART                  | Translation, Summarization    |
+| Model Type       | Classic Examples              | Modern Examples (2026)              | Best For                      |
+|------------------|-------------------------------|-------------------------------------|-------------------------------|
+| Encoder only     | BERT, RoBERTa, DistilBERT     | Modern encoder variants             | Classification, NER           |
+| Decoder only     | GPT-2, early GPT, LLaMA       | GPT-6.x, Claude 5.x, Gemini 4, Qwen4, DeepSeek V4 | Text generation, agents, chat |
+| Encoder-Decoder  | T5, BART                      | Still used for some seq2seq tasks   | Translation, Summarization    |
+
+Most production systems in 2026 use **decoder-only** LLMs (via APIs or open weights) plus techniques like RAG and tool use.
 
 ---
 
